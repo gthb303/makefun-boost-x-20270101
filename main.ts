@@ -64,3 +64,21 @@ if (remaining > 0) {
 }
 console.log('pool likes stay in place until the results are out');
 console.log('new year edition: hourly slots, one pool post each');
+// Field notes from the first slot: the opening quote answered the
+// Rego pool post, because a policy language people can read in
+// plain JavaScript is a different promise from a rules engine
+// only its authors can debug. The pool post was already liked
+// from an earlier edition, so the like was left exactly as it
+// was, and the play code was re-read right before posting. That
+// re-check mattered again: the second code in the set had
+// already rotated since setup, while the first code held. A
+// duplicate search for the first code from this account came
+// back empty before anything was published. The morning also
+// began with money settled, since yesterday's dollar was claimed
+// into the entry wallet before this edition started. Three more
+// pool posts are queued for the next three hours, each with its
+// own draft, and each code will be checked again in case the
+// set rotates while the late morning runs. Nothing here needs
+// to be clever; it needs to be steady, on time, and honest
+// about what was actually posted and when.
+console.log('first post entered this morning, three hourly slots to go');
